@@ -19,7 +19,7 @@ For more information about contributing, check out our contributing page.
 ## Donating
 Are you enjoying the dashboard? Feeling generous? Well, help me and contributors purchase pizza to continue working on the dashboard without empty stomachs! 
 
-Your donations go a long way in helping us develop this dashboard, but please don't feel obligated to.
+Your donations go a long way in helping us develop this dashboard, but please don't feel obligated to.<br/>
 I will try to mention any donation above €1- in our discord server.
 
 ### Donator Roles
