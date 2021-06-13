@@ -70,18 +70,18 @@ chmod -R 755 storage/* bootstrap/cache/
 ## Installation
 Now that all of the files have been downloaded we need to configure some core aspects of the Panel.
 
-You will need a database setup and a user with the correct permissions created for that database before
-continuing any further.
+**You will need a database setup and a database user with the correct permissions created for that database before**
+**continuing any further.**
 
 
-First we will copy over our default environment settings file, install core dependencies, and then generate a
+First, we will copy over our default environment settings file, install core dependencies, and then generate a
 new application encryption key.
 
 ``` bash
 cp .env.example .env
 composer install
 
-# Only run the command below if you are installing this Panel
+# Only run the command below if you are installing this Panel for the first time
 php artisan key:generate --force
 
 
@@ -96,17 +96,17 @@ Store it somewhere safe - not just on your server. If you lose it all encrypted 
 ### Environment Configuration
 Simply edit the .env to your needs
 
-Please **do not** forget to enter the database creds in here, or the next step won't work
-Please **do not** forget to enter your pterodactyl api key in here, or the next steps won't work
+Please **do not** forget to enter the database crediantials in here, or the next step won't work
+Please **do not** forget to enter your pterodactyl API key in here, or the next steps won't work
 
 ``` bash
 nano .env
 ```
 
 ### Database Setup
-Now we need to setup all of the base data for the Panel in the database you created earlier. **The command below
+Now we need to set up all of the base data for the Panel in the database you created earlier. **The command below
 may take some time to run depending on your machine. Please _DO NOT_ exit the process until it is completed!** This
-command will setup the database tables and then add all of the Nests & Eggs that power Pterodactyl.
+command will set up the database tables and then add all of the configuration options and default items.
 
 ``` bash
 php artisan migrate --seed --force
@@ -139,7 +139,7 @@ chown -R apache:apache /var/www/dashboard/*
 ```
 
 ### Crontab Configuration
-The first thing we need to do is create a new cronjob that runs every minute to process specific Dashboard tasks. like billing users hourly and suspending unpaid servers
+The first thing we need to do is create a new cron job that runs every minute to process specific Dashboard tasks. like billing users hourly and suspending unpaid servers
 
 ```bash
 * * * * * php /var/www/dashboard/artisan schedule:run >> /dev/null 2>&1
