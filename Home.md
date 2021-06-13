@@ -27,7 +27,7 @@ I will try to mention any donation above €1- in our discord server.
 **Gold Supporter** €25,- + <br/>
 **Silver Supporter** €15,- + <br/>
 **Bronze Supporter** €5,- + <br/>
-_all donators with a supporter role will als have access to a donators only channel_
+_all donators with a supporter role will also have access to a donators only channel_
 
 Every person that donates above €25- will also get a special place in this document to advertise their site
 PayPal.me link: [https://www.paypal.com/paypalme/avmg20](https://www.paypal.com/paypalme/avmg20)
