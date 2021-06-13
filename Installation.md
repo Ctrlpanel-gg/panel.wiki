@@ -14,7 +14,7 @@ I copied a some parts of pterodactyl’s documentation for the installation beca
 * `composer` v2
 
 ### Example Dependency Installation
-if you already have pterodactyl installed you can skip this step!
+_if you already have pterodactyl installed you can skip this step!_
 
 The commands below are simply an example of how you might install these dependencies. Please consult with your
 operating system's package manager to determine the correct packages to install.
@@ -44,7 +44,7 @@ sudo apt-get install php8.0-intl
 ```
 
 ### Installing Composer
-if you already have pterodactyl installed you can skip this step!
+_if you already have pterodactyl installed you can skip this step!_
 
 Composer is a dependency manager for PHP that allows us to ship everything you'll need code wise to operate the Panel. You'll
 need composer installed before continuing in this process.
