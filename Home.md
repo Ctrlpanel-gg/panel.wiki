@@ -17,6 +17,7 @@ I will try to mention all donations on our discord server. You will also be rewa
 **Gold Supporter** €50,- +
 **Silver Supporter** €25,- +
 **Bronze Supporter** €5,- +
+_all donators with a supporter role will have access to a donators only channel_
 
 Every person that donates above €25,- will also get a special place in this document to advertise their hosting and name.
 PayPal.me link: [https://www.paypal.com/paypalme/avmg20](https://www.paypal.com/paypalme/avmg20)
