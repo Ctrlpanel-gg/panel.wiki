@@ -1,4 +1,4 @@
-I copied a part of pterodactyl’s documentation for the installation because it uses the same dependencies and covers this area pretty good.
+I copied a some parts of pterodactyl’s documentation for the installation because it uses the same dependencies and covers this area pretty good.
 
 
 
