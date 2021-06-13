@@ -2,6 +2,28 @@ ControlPanel's Dashboard is a dashboard application designed to offer clients a 
 
 This dashboard offers an easy to use and free billing solution for all starting and experienced hosting providers. This dashboard has many customization options and added discord 0auth verification to offer a solid link between your discord server and your dashboard.
 
-### Made with
+## Discord Server
+Need a helping hand? Just want to chat? Join our discord server
+https://discord.gg/4Y6HjD2uyU
+
+## Donating
+Are you enjoying the dashboard? Feeling generous? Well, help me and contributors purchase pizza to continue working on the dashboard without empty stomachs! 
+
+Your donations go a long way in helping us develop this dashboard, but please don't feel obligated to.
+I will try to mention all donations on our discord server. You will also be rewarded with a special role.
+
+### Donator Roles
+**Platinum Supporter** €100,- +
+**Gold Supporter** €50,- +
+**Silver Supporter** €25,- +
+**Bronze Supporter** €5,- +
+
+Every person that donates above €25,- will also get a special place in this document to advertise their hosting and name.
+PayPal.me link: [https://www.paypal.com/paypalme/avmg20](https://www.paypal.com/paypalme/avmg20)
+
+## Made with
 This dashboard is built with Laravel as it offers a very robust and secure development environment.
-This dashboard uses https://adminlte.io/ for a clean and good looking front-end
+This dashboard uses https://adminlte.io/ for a clean and good looking front-end.
+
+
+
