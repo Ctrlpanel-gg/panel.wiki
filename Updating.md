@@ -6,6 +6,12 @@ php artisan down
 ### Pulling the new files
 ```bash
 sudo git pull
+chmod -R 755 /var/www/dashboard
+```
+
+### Update dependencies
+```bash
+composer install --no-dev --optimize-autoloader
 ```
 
 ### Updating the database
@@ -13,10 +19,22 @@ sudo git pull
 php artisan migrate --seed --force
 ```
 
-### Cache Config Files and Views
+### Clear Compiled Template Cache
 ```bash
-php artisan config:cache
-php artisan view:cache
+php artisan view:clear
+php artisan config:clear
+```
+
+### Set permissions
+```bash
+# If using NGINX or Apache (not on CentOS):
+chown -R www-data:www-data /var/www/dashboard/*
+
+# If using NGINX on CentOS:
+chown -R nginx:nginx /var/www/dashboard/*
+
+# If using Apache on CentOS
+chown -R apache:apache /var/www/dashboard/*
 ```
 
 ### Disable Maintenance Mode
