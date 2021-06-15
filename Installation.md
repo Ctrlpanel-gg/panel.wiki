@@ -163,7 +163,7 @@ Description=Dashboard Queue Worker
 User=www-data
 Group=www-data
 Restart=always
-ExecStart=/usr/bin/php /var/www/manage/artisan queue:work --sleep=3 --tries=3
+ExecStart=/usr/bin/php /var/www/dashboard/artisan queue:work --sleep=3 --tries=3
 
 [Install]
 WantedBy=multi-user.target
