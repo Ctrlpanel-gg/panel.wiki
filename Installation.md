@@ -79,7 +79,7 @@ new application encryption key.
 
 ``` bash
 cp .env.example .env
-composer install
+composer install --no-dev --optimize-autoloader
 
 # Only run the command below if you are installing this Panel for the first time
 php artisan key:generate --force
