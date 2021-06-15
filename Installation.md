@@ -139,10 +139,39 @@ chown -R apache:apache /var/www/dashboard/*
 ```
 
 ### Crontab Configuration
-The first thing we need to do is create a new cron job that runs every minute to process specific Dashboard tasks. like billing users hourly and suspending unpaid servers
+The first thing we need to do is create a new cron job that runs every minute to process specific Dashboard tasks. like billing users hourly and suspending unpaid servers. to open de crontab run: `crontab -e` and paste the following configuration into to crontab
 
 ```bash
 * * * * * php /var/www/dashboard/artisan schedule:run >> /dev/null 2>&1
+```
+
+### Create Queue Worker
+Next you need to create a new systemd worker to keep our queue process running in the background. This queue is responsible for sending emails and handling many other background tasks for the Dashboard.
+
+Create a file called `dashboard.service` in `/etc/systemd/system` with the contents below.
+
+```bash
+# Dashboard Queue Worker File
+# ----------------------------------
+
+[Unit]
+Description=Dashboard Queue Worker
+
+[Service]
+# On some systems the user and group might be different.
+# Some systems use `apache` or `nginx` as the user and group.
+User=www-data
+Group=www-data
+Restart=always
+ExecStart=/usr/bin/php /var/www/manage/artisan queue:work --sleep=3 --tries=3
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Finally, enable the service and set it to boot on machine start.
+```bash
+sudo systemctl enable --now dashboard.service
 ```
 
 
