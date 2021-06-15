@@ -36,6 +36,11 @@ sudo chown -R nginx:nginx /var/www/dashboard/*
 # If using Apache on CentOS
 sudo chown -R apache:apache /var/www/dashboard/*
 ```
+### Restarting Queue Workers 
+After every update you should restart the queue worker to ensure that the new code is loaded in and used.
+```bash
+sudo php artisan queue:restart
+```
 
 ### Disable Maintenance Mode
 ```bash
