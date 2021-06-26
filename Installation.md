@@ -1,4 +1,4 @@
-I copied a some parts of pterodactyl’s documentation for the installation because it uses the same dependencies and covers this area pretty good.
+I copied some parts of pterodactyl’s documentation for the installation because it uses the same dependencies and covers this area pretty good.
 
 
 
@@ -94,7 +94,7 @@ Back up your encryption key (APP_KEY in the `.env` file). It is used as an encry
 Store it somewhere safe - not just on your server. If you lose it all encrypted data is irrecoverable -- even if you have database backups.
 
 ### Environment Configuration
-Simply edit the .env to your needs
+Edit the .env to your needs
 
 Please **do not** forget to enter the database crediantials in here, or the next step won't work
 Please **do not** forget to enter your pterodactyl API key in here, or the next steps won't work
@@ -104,9 +104,9 @@ nano .env
 ```
 
 ### Database Setup
-Now we need to set up all of the base data for the Panel in the database you created earlier. **The command below
+We need to set up all of the base data for the Panel in the database you created earlier. **The command below
 may take some time to run depending on your machine. Please _DO NOT_ exit the process until it is completed!** This
-command will set up the database tables and then add all of the configuration options and default items.
+command will set up the database tables and add all configuration options and default items.
 
 ``` bash
 php artisan migrate --seed --force
@@ -213,3 +213,22 @@ sudo nginx -t
 # You need to restart nginx regardless of OS. only do this you haven't received any errors
 systemctl restart nginx
 ```
+
+### (Optional) Discord Auth
+Edit the .env file and look for discord related options :) make sure to fill out the desired options correctly.
+
+**Setting up auth**<br/>
+[How](http://faq.demostoreprestashop.com/faq.php?fid=133&pid=41) to get CLIENT_ID and CLIENT_SECRET <br />
+for the redirect uri you have to use YOUR_WEBSITE_URI + /auth/callback (example: https://bitsec.dev/auth/callback)
+
+**Adding the discord bot**<br/>
+if you would like to automatically force new users into your discord server after they have verified, you will need to set up a discord bot. This can be an already existing discord bot in your server.
+
+1. add your discord bot to your server and give him the appropriate permissions.
+2. add your discord bot token to the .env file.
+3. add your discord server(guild) ID to the .env file.
+
+That's it! The dashboard can now use your bot to make API calls to discord to place new users into your discord server. your bot will not come online as we only use it to make API calls when some 1 verifies, you can still use your bot as your normally would :)
+
+**Custom role reward**
+If you would like to give your users a custom role automatically when they verify their discord account, you have to copy the ID of an existing role in your discord server and place it in the .env as well.
