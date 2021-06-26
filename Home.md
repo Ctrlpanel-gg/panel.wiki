@@ -29,7 +29,7 @@ I will try to mention any donation above €1- in our discord server.
 **Bronze Supporter** €5,- + <br/>
 _all donators with a supporter role will also have access to a donators only channel_
 
-Every person that donates above €25- will also get a special place in this document to advertise their site
+Every person that donates above €25- will also get a special place in this document to advertise their site <br/>
 Ko-fi link: [https://ko-fi.com/avmg20](https://ko-fi.com/avmg20)
 _Please notify me when you've donated so I can respond quicker :) **AVMG#1234**_
 
