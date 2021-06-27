@@ -231,4 +231,4 @@ if you would like to automatically force new users into your discord server afte
 That's it! The dashboard can now use your bot to make API calls to discord to place new users into your discord server. your bot will not come online as we only use it to make API calls when some 1 verifies, you can still use your bot as your normally would :)
 
 **Custom role reward**<br/>
-If you would like to give your users a custom role automatically when they verify their discord account, you have to copy the ID of an existing role in your discord server and place it in the .env as well.
+If you would like to give your users a custom role automatically when they verify their discord account, you have to copy the ID of an existing role from your discord server and place it in the .env as well.
