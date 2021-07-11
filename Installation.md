@@ -104,6 +104,17 @@ nano .env
 ```
 
 ### Database Setup
+To make a database and database user, you can follow this guide.
+This is for MariaDB. Please change the USE_YOUR_OWN_PASSWORD part to your password. Also, 127.0.0.1 is for localhost. Please have basic knowledge of Linux before attempting this. Use at your own responsibility.
+```bash
+mysql -u root -p
+CREATE DATABASE dashboard;
+CREATE USER 'dashboarduser'@'127.0.0.1' IDENTIFIED BY 'USE_YOUR_OWN_PASSWORD';
+GRANT ALL PRIVILEGES ON *.* TO 'dashboarduser'@'127.0.0.1' WITH GRANT OPTION;
+FLUSH PRIVILEGES;
+```
+
+
 We need to set up all of the base data for the Panel in the database you created earlier. **The command below
 may take some time to run depending on your machine. Please _DO NOT_ exit the process until it is completed!** This
 command will set up the database tables and add all configuration options and default items.
