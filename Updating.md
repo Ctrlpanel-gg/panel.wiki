@@ -5,6 +5,7 @@ sudo php artisan down
 ```
 ### Pulling the new files
 ```bash
+sudo git stash
 sudo git pull
 sudo chmod -R 755 /var/www/dashboard
 ```
