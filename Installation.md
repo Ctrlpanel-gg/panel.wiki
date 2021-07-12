@@ -93,16 +93,6 @@ php artisan storage:link
 Back up your encryption key (APP_KEY in the `.env` file). It is used as an encryption key for all data that needs to be stored securely (e.g. api keys).
 Store it somewhere safe - not just on your server. If you lose it all encrypted data is irrecoverable -- even if you have database backups.
 
-### Environment Configuration
-Edit the .env to your needs
-
-Please **do not** forget to enter the database crediantials in here, or the next step won't work
-Please **do not** forget to enter your pterodactyl API key in here, or the next steps won't work
-
-``` bash
-nano .env
-```
-
 ### Database Setup
 To make a database and database user, you can follow this guide.
 This is for MariaDB. Please change the USE_YOUR_OWN_PASSWORD part to your password. Also, 127.0.0.1 is for localhost. Please have basic knowledge of Linux before attempting this. Use at your own responsibility.
@@ -114,6 +104,15 @@ GRANT ALL PRIVILEGES ON *.* TO 'dashboarduser'@'127.0.0.1' WITH GRANT OPTION;
 FLUSH PRIVILEGES;
 ```
 
+### Environment Configuration
+Edit the .env to your needs
+
+Please **do not** forget to enter the database crediantials in here, or the next step won't work
+Please **do not** forget to enter your pterodactyl API key in here, or the next steps won't work
+
+``` bash
+nano .env
+```
 
 We need to set up all of the base data for the Panel in the database you created earlier. **The command below
 may take some time to run depending on your machine. Please _DO NOT_ exit the process until it is completed!** This
